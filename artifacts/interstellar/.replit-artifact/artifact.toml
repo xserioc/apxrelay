@@ -1,0 +1,35 @@
+kind = "web"
+previewPath = "/"
+title = "Apex Relay"
+description = "Apex Relay is a browser-style web app with web search, game and app catalogs, tabs, privacy settings, and a proxy."
+version = "1.0.0"
+id = "artifacts/interstellar"
+router = "path"
+
+[[services]]
+name = "web"
+paths = ["/", "/wisp"]
+localPort = 18780
+
+[services.development]
+run = "pnpm --filter @workspace/interstellar run dev"
+
+[services.production.build]
+args = ["pnpm", "--filter", "@workspace/interstellar", "run", "build"]
+
+[services.production.build.env]
+NODE_ENV = "production"
+
+[services.production.run]
+args = ["node", "--enable-source-maps", "artifacts/interstellar/src/server.js"]
+
+[services.production.run.env]
+PORT = "18780"
+NODE_ENV = "production"
+
+[services.production.health.startup]
+path = "/"
+
+[services.env]
+PORT = "18780"
+BASE_PATH = "/"

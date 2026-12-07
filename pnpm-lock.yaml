@@ -156,11 +156,6 @@ overrides:
   esbuild: 0.28.2
   js-yaml: 4.3.2
 
-patchedDependencies:
-  '@mercuryworkshop/bare-mux@2.1.9':
-    hash: 45d83f8c4aa640239d1841ae9cd7d9af438b01465829b1257e3d5e2d0744c367
-    path: artifacts/interstellar/patches/@mercuryworkshop__bare-mux@2.1.9.patch
-
 importers:
 
   .:
@@ -232,7 +227,7 @@ importers:
     dependencies:
       '@mercuryworkshop/bare-mux':
         specifier: ^2.1.9
-        version: 2.1.9(patch_hash=45d83f8c4aa640239d1841ae9cd7d9af438b01465829b1257e3d5e2d0744c367)
+        version: 2.1.9
       '@mercuryworkshop/epoxy-transport':
         specifier: file:vendor/mercuryworkshop-epoxy-transport-2.1.28-epx.e5f13bb.tgz
         version: file:artifacts/interstellar/vendor/mercuryworkshop-epoxy-transport-2.1.28-epx.e5f13bb.tgz
@@ -3700,7 +3695,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mercuryworkshop/bare-mux@2.1.9(patch_hash=45d83f8c4aa640239d1841ae9cd7d9af438b01465829b1257e3d5e2d0744c367)': {}
+  '@mercuryworkshop/bare-mux@2.1.9': {}
 
   '@mercuryworkshop/epoxy-tls@file:artifacts/interstellar/vendor/mercuryworkshop-epoxy-tls-2.1.19-1-e5f13bb.tgz': {}
 
@@ -3714,7 +3709,7 @@ snapshots:
 
   '@mercuryworkshop/scramjet@1.1.0':
     dependencies:
-      '@mercuryworkshop/bare-mux': 2.1.9(patch_hash=45d83f8c4aa640239d1841ae9cd7d9af438b01465829b1257e3d5e2d0744c367)
+      '@mercuryworkshop/bare-mux': 2.1.9
       dom-serializer: 2.0.0
       domhandler: 5.0.3
       domutils: 3.2.2
@@ -4629,7 +4624,7 @@ snapshots:
 
   '@titaniumnetwork-dev/ultraviolet@3.2.10':
     dependencies:
-      '@mercuryworkshop/bare-mux': 2.1.9(patch_hash=45d83f8c4aa640239d1841ae9cd7d9af438b01465829b1257e3d5e2d0744c367)
+      '@mercuryworkshop/bare-mux': 2.1.9
       astring: 1.9.0
       events: 3.3.0
       idb: 8.0.4
