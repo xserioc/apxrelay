@@ -1,0 +1,4 @@
+{
+  "name": "apxrelay",
+  "postAttachCommand": "pnpm --filter @workspace/interstellar start"
+}
